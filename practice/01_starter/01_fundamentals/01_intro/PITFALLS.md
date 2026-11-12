@@ -1,3 +1,12 @@
+---
+title: PITFALLS
+description: 01_intro 실습 과제의 실패 조건·흔한 실수·성능 유의사항 점검 목록
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 # ⚠️ 01_starter — 01_fundamentals / 01_intro Pitfalls (실습 과제)
 
 ## 1. 언제 제대로 동작하지 않는가 (Failure Modes & Edge Cases)

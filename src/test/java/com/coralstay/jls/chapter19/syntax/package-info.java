@@ -1,3 +1,12 @@
+// ---
+// title: package-info
+// description: JLS 19장 Syntax 테스트 패키지의 Javadoc 개요로 Grammar Reference 절을 안내한다
+// authors: [coralstay]
+// license: AGPL-3.0-only
+// status: draft
+// created_date: '2026-11-06'
+// updated_date: '2026-11-06'
+// ---
 /**
  * Chapter 19: Syntax
  *

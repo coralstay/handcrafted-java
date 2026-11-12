@@ -1,3 +1,12 @@
+// ---
+// title: package-info
+// description: JLS 13장 Binary Compatibility 데모 패키지의 Javadoc 개요로 절 목차를 나열한다
+// authors: [coralstay]
+// license: AGPL-3.0-only
+// status: draft
+// created_date: '2026-11-06'
+// updated_date: '2026-11-06'
+// ---
 /**
  * Chapter 13: Binary Compatibility
  *

@@ -1,3 +1,12 @@
+// ---
+// title: Main
+// description: IntelliJ 프로젝트 템플릿이 만든 Hello World 진입점으로 JLS 학습 코드와 무관한 자리표시자
+// authors: [coralstay]
+// license: AGPL-3.0-only
+// status: draft
+// created_date: '2026-11-06'
+// updated_date: '2026-11-06'
+// ---
 package com.coralstay;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or

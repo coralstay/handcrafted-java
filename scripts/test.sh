@@ -1,4 +1,13 @@
 #!/usr/bin/env bash
+# ---
+# title: test
+# description: 실습 폴더의 test.cpp·test.py·test.java·test.sql을 언어별로 실행해 통과 여부를 채점하는 스크립트
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # 실습 과제(test.cpp / test.py / test.java / test.sql) 0.1초 고속 채점기
 set -euo pipefail
 

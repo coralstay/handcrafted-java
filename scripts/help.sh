@@ -1,4 +1,13 @@
 #!/usr/bin/env bash
+# ---
+# title: help
+# description: 실습 실행·테스트·원문 역추적·스니펫 검색 명령어를 한 화면에 보여주는 치트시트 출력기
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # 프로젝트 실습 실행·테스트·역추적·스니펫 도구 치트시트
 set -euo pipefail
 cat << 'EOF'
