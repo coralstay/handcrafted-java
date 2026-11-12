@@ -1,3 +1,12 @@
+// ---
+// title: SyntaxDemo
+// description: JLS 19장 Syntax 실습 데모로 Grammar Reference 절의 TODO 스텁 하나를 main이 호출하는 단독 실행 진입점
+// authors: [coralstay]
+// license: AGPL-3.0-only
+// status: draft
+// created_date: '2026-11-06'
+// updated_date: '2026-11-06'
+// ---
 package com.coralstay.jls.chapter19.syntax;
 
 /**
@@ -13,10 +22,10 @@ package com.coralstay.jls.chapter19.syntax;
  */
 public final class SyntaxDemo {
 
-    private SyntaxDemo() {
+    private SyntaxDemo() {  // ---- 1
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) {  // ---- 2
         System.out.println("=== Chapter 19: Syntax ===");
         grammarReference();
     }
@@ -28,3 +37,10 @@ public final class SyntaxDemo {
     }
 
 }
+
+// ======== 노트 ========
+// 1 인스턴스화 금지
+//   설명: 정적 main과 절별 정적 메서드만 담는 실습 홀더라서 private 생성자로 new를 막는다. 상태가 없는 클래스임을 코드로 못 박는 것이다.
+// 2 장 단독 진입점
+//   설명: 다른 장 클래스에 의존하지 않고 java -cp 로 이 클래스만 실행할 수 있어야 한다. main이 절 메서드를 JLS 목차 순서대로 호출하므로 출력 순서가 곧 목차 순서이고, 순서가 어긋나면 절을 빠뜨렸다는 신호다.
+//   개념: 실습 스텁(TODO 메서드)

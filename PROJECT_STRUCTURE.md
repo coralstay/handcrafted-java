@@ -1,3 +1,12 @@
+---
+title: PROJECT_STRUCTURE
+description: contents·content_data·practice 등 doctree handcrafted 표준 디렉터리 구조와 역할 규격
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 # handcrafted-java 디렉토리 및 아키텍처 규격 (`handcrafted`)
 
 본 프로젝트는 `doctree scaffold handcrafted` 명령으로 표준 구조가 강제·검증됩니다.

@@ -1,3 +1,12 @@
+// ---
+// title: ThreadsAndLocksDemoTest
+// description: ThreadsAndLocksDemo의 JLS 17장 절별 테스트 스텁으로 전부 @Disabled 상태이며 구현 시 해제한다
+// authors: [coralstay]
+// license: AGPL-3.0-only
+// status: draft
+// created_date: '2026-11-06'
+// updated_date: '2026-11-06'
+// ---
 package com.coralstay.jls.chapter17.threadsandlocks;
 
 import org.junit.jupiter.api.Disabled;

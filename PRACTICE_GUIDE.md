@@ -1,3 +1,12 @@
+---
+title: PRACTICE_GUIDE
+description: 실습 실행·단위 테스트·함정 점검·원문 역추적·스니펫 조회 순서를 안내하는 수련(Kata) 실습 가이드
+authors: [coralstay]
+license: AGPL-3.0-only
+status: draft
+created_date: '2026-11-06'
+updated_date: '2026-11-06'
+---
 # handcrafted-java 수련(Kata) 실습 가이드
 
 1. 실습 코드 실행: `./scripts/run.sh practice/<트랙_또는_분류>/<도서_슬러그>/<장>/<절>`

@@ -1,4 +1,13 @@
 #!/usr/bin/env bash
+# ---
+# title: run
+# description: 실습 폴더의 main.py·main.cpp·main.java·main.sql을 확장자에 맞는 도구로 바로 실행하는 스크립트
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
 # 실습 과제(main.cpp / main.py / main.java / main.sql) 0.1초 고속 실행기
 set -euo pipefail
 
