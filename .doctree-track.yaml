@@ -1,0 +1,7 @@
+schema_version: 1
+track: handcrafted-java
+target_lang: java
+content_langs:
+  - java
+  - kotlin
+docs_in_readme: false
